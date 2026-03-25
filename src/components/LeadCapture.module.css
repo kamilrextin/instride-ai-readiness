@@ -1,0 +1,270 @@
+.container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #f7f7f8 0%, #eef3ff 100%);
+}
+
+.header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 18px 40px;
+  }
+}
+
+.backLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: var(--text-primary);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding: 40px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 480px;
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 920px;
+    align-items: center;
+  }
+}
+
+.preview {
+  background: var(--bg-dark);
+  border-radius: 20px;
+  padding: 32px 24px;
+  color: var(--text-inverse);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  order: -1;
+}
+
+@media (min-width: 900px) {
+  .preview {
+    padding: 40px 32px;
+    order: 0;
+  }
+}
+
+.previewBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.scorePreview {
+  margin-bottom: 28px;
+}
+
+.scoreCircle {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.scoreCircle .blur {
+  font-size: 56px;
+  font-weight: 700;
+  filter: blur(8px);
+  opacity: 0.7;
+}
+
+@media (min-width: 768px) {
+  .scoreCircle .blur {
+    font-size: 64px;
+  }
+}
+
+.scoreMax {
+  font-size: 20px;
+  font-weight: 500;
+  opacity: 0.5;
+  margin-left: 4px;
+}
+
+.scoreLabel .blur {
+  font-size: 18px;
+  font-weight: 600;
+  filter: blur(6px);
+  opacity: 0.7;
+}
+
+.previewMetrics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.previewMetric {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.previewMetric svg {
+  color: var(--success);
+}
+
+.previewNote {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  max-width: 260px;
+}
+
+.form {
+  background: var(--bg-primary);
+  border-radius: 20px;
+  padding: 28px 24px;
+}
+
+@media (min-width: 768px) {
+  .form {
+    padding: 36px 32px;
+  }
+}
+
+.formTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.formSubtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+@media (min-width: 500px) {
+  .formGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.input::placeholder {
+  color: var(--text-light);
+}
+
+.inputError {
+  border-color: var(--accent);
+}
+
+.error {
+  display: block;
+  font-size: 12px;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+.submitButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: var(--accent);
+  border-radius: 10px;
+  margin-top: 20px;
+  transition: all 0.2s ease;
+}
+
+.submitButton:hover {
+  background: var(--accent-hover);
+}
+
+.privacy {
+  font-size: 11px;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 14px;
+  line-height: 1.5;
+}

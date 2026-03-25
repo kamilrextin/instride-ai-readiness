@@ -1,0 +1,28 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  height: 28px;
+  width: auto;
+}
+
+.wordmark {
+  height: 20px;
+  width: auto;
+}
+
+.small .icon {
+  height: 24px;
+}
+
+.small .wordmark {
+  height: 17px;
+}
+
+.inverted .icon,
+.inverted .wordmark {
+  filter: brightness(0) invert(1);
+}

@@ -1,0 +1,381 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #f7f7f8 0%, #f0f4ff 100%);
+}
+
+.header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 18px 40px;
+  }
+}
+
+.resetButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.resetButton:hover {
+  background: var(--border-light);
+  color: var(--text-primary);
+}
+
+.main {
+  flex: 1;
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding: 48px 40px;
+  }
+}
+
+/* Hero Score */
+.heroSection {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heroLabel {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.scoreDisplay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scoreCircle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 5px solid var(--score-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+@media (min-width: 768px) {
+  .scoreCircle {
+    width: 160px;
+    height: 160px;
+    border-width: 6px;
+  }
+}
+
+.scoreValue {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  .scoreValue {
+    font-size: 56px;
+  }
+}
+
+.scoreMax {
+  font-size: 18px;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.scoreLabel {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media (min-width: 768px) {
+  .scoreLabel {
+    font-size: 22px;
+  }
+}
+
+/* Section Titles */
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: var(--text-primary);
+}
+
+/* Breakdown */
+.breakdownSection {
+  background: var(--bg-primary);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .breakdownSection {
+    padding: 28px;
+    border-radius: 20px;
+  }
+}
+
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.breakdownItem {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.breakdownItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.breakdownHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.breakdownCategory {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.breakdownScore {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.breakdownBar {
+  height: 6px;
+  background: var(--bg-secondary);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.breakdownFill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.breakdownBenchmark {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.iconStrong {
+  color: var(--success);
+}
+
+.iconModerate {
+  color: var(--warning);
+}
+
+.iconWeak {
+  color: var(--accent);
+}
+
+/* Industry */
+.industrySection {
+  margin-bottom: 20px;
+}
+
+.industryCard {
+  background: var(--bg-primary);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.industryCard svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.industryCard p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Recommendations */
+.recommendationsSection {
+  background: var(--bg-primary);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .recommendationsSection {
+    padding: 28px;
+    border-radius: 20px;
+  }
+}
+
+.recommendations {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.recommendation {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.recommendationNumber {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.recommendation p {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.6;
+  padding-top: 3px;
+}
+
+/* CTA */
+.ctaSection {
+  margin-bottom: 20px;
+}
+
+.ctaCard {
+  background: var(--bg-dark);
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  color: var(--text-inverse);
+}
+
+@media (min-width: 768px) {
+  .ctaCard {
+    padding: 40px 32px;
+  }
+}
+
+.ctaTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .ctaTitle {
+    font-size: 26px;
+  }
+}
+
+.ctaDescription {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 28px;
+}
+
+.ctaButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+@media (min-width: 500px) {
+  .ctaButtons {
+    flex-direction: row;
+    gap: 14px;
+  }
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all 0.2s;
+}
+
+.ctaPrimary {
+  background: var(--accent);
+  color: white;
+}
+
+.ctaPrimary:hover {
+  background: var(--accent-hover);
+}
+
+.ctaSecondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.ctaSecondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-light);
+}
